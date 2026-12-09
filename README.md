@@ -29,9 +29,13 @@ All devices must be signed in to the same Tailscale tailnet (or have explicitly 
 |---|---|
 | Main Android phone | [Tailscale](https://tailscale.com/download) and [Primitive FTPd](https://f-droid.org/packages/org.primftpd/) |
 | Windows 10/11 PC | [Tailscale](https://tailscale.com/download) and [WinSCP](https://winscp.net/eng/download.php) |
-| Second Android phone | [Tailscale](https://tailscale.com/download) and an SFTP-capable file manager such as [Voyager](https://github.com/AlanHuang99/Voyager) |
+| Second Android phone | [Tailscale](https://tailscale.com/download) and an SFTP-capable file manager such as [Voyager](https://f-droid.org/packages/com.voyagerfiles/) |
 
-## Quick start\n\nFor a shorter guided checklist, see [QUICK-START.md](QUICK-START.md). Common questions are answered in [FAQ.md](FAQ.md), and the network layout is in [NETWORK-DIAGRAM.md](NETWORK-DIAGRAM.md).\n\n## Setup: main Android phone (SFTP server)
+## Quick start
+
+For a shorter guided checklist, see [QUICK-START.md](QUICK-START.md). Common questions are answered in [FAQ.md](FAQ.md), and the network layout is in [NETWORK-DIAGRAM.md](NETWORK-DIAGRAM.md).
+
+## Setup: main Android phone (SFTP server)
 
 1. Install Tailscale and Primitive FTPd from their official sources.
 2. Open Tailscale, sign in, and connect the phone to your tailnet.
